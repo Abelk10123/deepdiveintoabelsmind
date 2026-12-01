@@ -12,6 +12,24 @@ It's one static HTML page with inline CSS. There's no framework and no build ste
 
 The full history, newest first. Every version shipped as its own pull request.
 
+### v1.1.0: Sprint 5, content top-up (30 Nov 2026)
+
+**Added**
+- Wine quality prediction & ML analysis project (Oct 2025 – Jan 2026, complete): 1,599 observations, 11 features, Linear Regression (R² 0.316) against a Decision Tree (R² 0.249).
+- Two more travel photos, so the gallery has 14.
+- A short caption on every travel photo. They only say what you can see. I haven't named any places.
+- A "GitHub link coming soon" slot on each personal project. The private projects say the code is available on request.
+
+**Changed**
+- The EV platform entry now has the 614-record vehicle dataset, Folium maps, 153 pytest tests across 17 modules, and a private-repo note.
+- The CV PDF is now the newer CV. My phone number and university email are removed, my Gmail address is on it, and its interests line matches the site: Badminton, Table Tennis, Travelling, Meditation.
+
+**Known issues**
+- The About me copy is still a draft.
+- Photos need places adding to their captions.
+
+---
+
 ### v1.0.0: Sprint 4, release (28 Nov 2026)
 
 This is the first full release. Nothing new on the page. This sprint was a final check of everything from v0.1.0 to v0.3.0.
@@ -100,6 +118,7 @@ This is the first full release. Nothing new on the page. This sprint was a final
 | v0.2.0 | 2. Content | Thu 26 Nov, 21:30 | Contacts, hobbies, projects, travel gallery, CV preview |
 | v0.3.0 | 3. Design | Fri 27 Nov, 17:00 | Final design touches and an accessibility pass |
 | v1.0.0 | 4. Release | Sat 28 Nov | Final checks and full patch notes |
+| v1.1.0 | 5. Content top-up | Mon 30 Nov | More projects, photos with captions, GitHub link slots, newer CV |
 
 After merging, tag `v1.0.0` on `main`.
 
