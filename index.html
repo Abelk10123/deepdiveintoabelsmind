@@ -21,18 +21,18 @@
 <meta name="twitter:description" content="Technical enough to build it. Clear enough to explain it.">
 <meta name="twitter:image" content="https://abelk10123.github.io/deepdiveintoabelsmind/images/portrait.jpg">
 <meta name="color-scheme" content="light dark">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fff'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='800' font-size='18' text-anchor='middle' fill='%23b93d0b'%3EAK%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fff'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='800' font-size='18' text-anchor='middle' fill='%231d4e89'%3EAK%3C/text%3E%3C/svg%3E">
 <meta name="theme-color" content="#ffffff">
 <script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#141414;--muted:#55524d;--accent:#b93d0b;--line:#141414;--soft:#e6e2dc;--bg:#fff;--wrap:1120px}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--ink:#ece8e2;--muted:#b0aba3;--accent:#f0814d;--line:#ece8e2;--soft:#34312d;--bg:#141312;color-scheme:dark}}
-:root[data-theme=dark]{--ink:#ece8e2;--muted:#b0aba3;--accent:#f0814d;--line:#ece8e2;--soft:#34312d;--bg:#141312;color-scheme:dark}
+:root{--ink:#1f2328;--muted:#545b64;--accent:#1d4e89;--line:#1f2328;--soft:#e3e6ea;--bg:#fff;--wrap:1120px}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--ink:#e6e8eb;--muted:#a8afb8;--accent:#8db4e8;--line:#e6e8eb;--soft:#33383f;--bg:#1c1f24;color-scheme:dark}}
+:root[data-theme=dark]{--ink:#e6e8eb;--muted:#a8afb8;--accent:#8db4e8;--line:#e6e8eb;--soft:#33383f;--bg:#1c1f24;color-scheme:dark}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;color-scheme:light dark;touch-action:manipulation;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:rgba(185,61,11,.15)}
+html{scroll-behavior:smooth;color-scheme:light dark;touch-action:manipulation;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:rgba(29,78,137,.15)}
 :root[data-theme=light]{color-scheme:light}
 section,[id]{scroll-margin-top:16px}
 p,li{text-wrap:pretty}
@@ -49,7 +49,7 @@ a:hover{color:var(--accent)}
 
 /* photo frame */
 .ph{margin:0;background:var(--soft);overflow:hidden;position:relative}
-.ph img{display:block;width:100%;height:100%;object-fit:cover}
+.ph img{display:block;width:100%;height:100%;object-fit:cover;color:var(--ink);font:500 14px/1.4 Archivo,sans-serif}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .ph img{filter:brightness(.9)}}
 :root[data-theme=dark] .ph img{filter:brightness(.9)}
 
@@ -60,7 +60,7 @@ a:hover{color:var(--accent)}
 .top nav{display:flex;gap:24px;font:600 14px Archivo,sans-serif}
 .top nav a{text-decoration:none;padding:14px 0}
 .top nav a:hover{text-decoration:underline}
-.theme{font:600 14px Archivo,sans-serif;color:inherit;background:none;border:2px solid var(--line);padding:6px 12px;cursor:pointer}
+.theme{display:inline-grid;place-items:center;width:40px;height:40px;color:inherit;background:none;border:2px solid var(--line);padding:0;cursor:pointer}
 .theme:hover{border-color:var(--accent);color:var(--accent)}
 
 .hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:end;padding-top:64px;padding-bottom:56px}
@@ -158,7 +158,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
       <a href="#outside">Outside work</a>
       <a href="#travels">Travels</a>
       <a href="#cv">CV</a>
-      <button class="theme" type="button" hidden>Dark mode</button>
+      <button class="theme" type="button" aria-label="Switch to dark mode" hidden><svg class="moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="currentColor"/></svg><svg class="sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
     </nav>
   </div>
 </header>
@@ -365,18 +365,17 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
     <h2 id="trav-h">Travels</h2>
     <div>
     <ul class="gallery">
-      <li><figure class="ph"><img src="images/travel-01.jpg" alt="A city skyline with tall towers across a stretch of water at dusk" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>City skyline across the water at dusk</figcaption></figure></li>
-      <li><figure class="ph"><img src="images/travel-02.jpg" alt="A cable car line above snow-covered mountains and a glacier" width="1600" height="901" loading="lazy" decoding="async"><figcaption>Cable car line over a glacier</figcaption></figure></li>
-      <li><figure class="ph"><img src="images/travel-03.jpg" alt="Snowy mountain peaks seen past a cable car mast, with a red train below" width="1600" height="901" loading="lazy" decoding="async"><figcaption>Snowy peaks above a red train</figcaption></figure></li>
-      <li><figure class="ph"><img src="images/travel-04.jpg" alt="A busy street at night lit by bright neon signs" width="1020" height="1600" loading="lazy" decoding="async"><figcaption>Neon signs on a busy night street</figcaption></figure></li>
-      <li><figure class="ph"><img src="images/travel-05.jpg" alt="A wide empty road at sunrise lined with city buildings" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>Empty road at sunrise</figcaption></figure></li>
-      <li><figure class="ph"><img src="images/travel-06.jpg" alt="A road with a cycle lane, the sun low behind the buildings" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>Low sun along a cycle lane</figcaption></figure></li>
-      <li><figure class="ph"><img src="images/travel-07.jpg" alt="A table with a charcoal grill and plates of sliced meat" width="1600" height="901" loading="lazy" decoding="async"><figcaption>Charcoal grill and sliced meat</figcaption></figure></li>
-      <li><figure class="ph"><img src="images/travel-08.jpg" alt="A hot pot on a wooden table surrounded by side dishes" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>Hot pot and side dishes</figcaption></figure></li>
-      <li><figure class="ph"><img src="images/travel-09.jpg" alt="A rice bowl and small side dishes on a red counter" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>Rice bowl on a red counter</figcaption></figure></li>
-      <li><figure class="ph"><img src="images/travel-10.jpg" alt="A bamboo tray with bowls of rice and stewed dishes" width="739" height="1600" loading="lazy" decoding="async"><figcaption>Rice and stewed dishes on a bamboo tray</figcaption></figure></li>
-      <li><figure class="ph"><img src="images/travel-11.jpg" alt="A tray of chips and a toasted sandwich wrapped in foil" width="1600" height="1600" loading="lazy" decoding="async"><figcaption>Chips and a toasted sandwich</figcaption></figure></li>
-      <li><figure class="ph"><img src="images/travel-12.jpg" alt="Two pastries and an iced green drink on a table" width="1600" height="1600" loading="lazy" decoding="async"><figcaption>Pastries and an iced green drink</figcaption></figure></li>
+      <li><figure class="ph"><img src="images/travel-01.jpg" alt="The Shanghai skyline across the water at dusk" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>Shanghai skyline</figcaption></figure></li>
+      <li><figure class="ph"><img src="images/travel-02.jpg" alt="A cable car line above snow-covered mountains and a glacier in Switzerland" width="1600" height="901" loading="lazy" decoding="async"><figcaption>Views from the cable car in Switzerland</figcaption></figure></li>
+      <li><figure class="ph"><img src="images/travel-03.jpg" alt="Snowy Alpine peaks seen past a cable car mast, with a red train below" width="1600" height="901" loading="lazy" decoding="async"><figcaption>Train through the Alps</figcaption></figure></li>
+      <li><figure class="ph"><img src="images/travel-04.jpg" alt="A busy street in Vietnam at night, lit by bright neon signs" width="1020" height="1600" loading="lazy" decoding="async"><figcaption>Vietnam Night Life</figcaption></figure></li>
+      <li><figure class="ph"><img src="images/travel-05.jpg" alt="A wide empty road at sunrise in Ningbo, China, lined with city buildings" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>Sunrise in Ningbo, China</figcaption></figure></li>
+      <li><figure class="ph"><img src="images/travel-07.jpg" alt="A charcoal grill and plates of sliced meat on a restaurant table in China" width="1600" height="901" loading="lazy" decoding="async"><figcaption>Grilled meat that I really enjoyed in a restaurant in China</figcaption></figure></li>
+      <li><figure class="ph"><img src="images/travel-08.jpg" alt="A Korean hot pot on a wooden table surrounded by side dishes" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>Korean food with hotpot</figcaption></figure></li>
+      <li><figure class="ph"><img src="images/travel-09.jpg" alt="A Japanese rice bowl, skewers and seaweed on a red counter" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>Japanese skewers, seaweed, very YUM!</figcaption></figure></li>
+      <li><figure class="ph"><img src="images/travel-10.jpg" alt="A traditional Vietnamese breakfast of rice and stewed dishes on a bamboo tray" width="739" height="1600" loading="lazy" decoding="async"><figcaption>Traditional Vietnamese breakfast</figcaption></figure></li>
+      <li><figure class="ph"><img src="images/travel-11.jpg" alt="A tray of chips and a toasted sandwich wrapped in foil from my favourite food spot in Nottingham" width="1600" height="1600" loading="lazy" decoding="async"><figcaption>My favourite food spot in Nottingham</figcaption></figure></li>
+      <li><figure class="ph"><img src="images/travel-12.jpg" alt="Two pastries and an iced green drink on a café table" width="1600" height="1600" loading="lazy" decoding="async"><figcaption>I love pastries and visiting cafes!</figcaption></figure></li>
       <li><figure class="ph"><img src="images/travel-13.jpg" alt="Three people posing in a busy pedestrian street at sunset, two in long traditional-style costumes, with ornate multi-storey buildings behind" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>Street at sunset with people in costume</figcaption></figure></li>
       <li><figure class="ph"><img src="images/travel-14.jpg" alt="Palm trees and bushes under a blue sky beside a road with parked cars" width="1600" height="720" loading="lazy" decoding="async"><figcaption>Palm trees and blue sky by a road</figcaption></figure></li>
     </ul>
@@ -388,11 +387,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
   <div class="wrap">
     <h2 id="cv-h">CV</h2>
     <div>
-      <p class="cv-actions"><a href="cv/Abel_Kokkattu_CV.pdf" download>Download my CV (PDF)</a></p>
+      <p class="cv-actions"><a href="cv/Abel_Kokkattu_CV.pdf?v=1.3" download>Download my CV (PDF)</a></p>
       <details>
         <summary>Preview my CV</summary>
-        <object class="cv-frame" data="cv/Abel_Kokkattu_CV.pdf" type="application/pdf" aria-label="My CV as a PDF">
-          <p>Your browser can’t show the PDF here. <a href="cv/Abel_Kokkattu_CV.pdf" download>Download my CV (PDF)</a>.</p>
+        <object class="cv-frame" data="cv/Abel_Kokkattu_CV.pdf?v=1.3" type="application/pdf" aria-label="My CV as a PDF">
+          <p>Your browser can’t show the PDF here. <a href="cv/Abel_Kokkattu_CV.pdf?v=1.3" download>Download my CV (PDF)</a>.</p>
         </object>
       </details>
     </div>
@@ -410,7 +409,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
 (function(){
   var r=document.documentElement,b=document.querySelector(".theme"),m=matchMedia("(prefers-color-scheme:dark)"),t=document.querySelector('meta[name=theme-color]');
   function dark(){var v=r.getAttribute("data-theme");return v?v==="dark":m.matches}
-  function sync(){b.textContent=dark()?"Light mode":"Dark mode";t.content=dark()?"#141312":"#ffffff"}
+  function sync(){var d=dark();b.setAttribute("aria-label",d?"Switch to light mode":"Switch to dark mode");b.title=b.getAttribute("aria-label");b.querySelector(".sun").style.display=d?"":"none";b.querySelector(".moon").style.display=d?"none":"";t.content=dark()?"#1c1f24":"#ffffff"}
   b.hidden=false;sync();
   b.addEventListener("click",function(){var v=dark()?"light":"dark";r.setAttribute("data-theme",v);try{localStorage.setItem("theme",v)}catch(e){}sync()});
   m.addEventListener("change",sync);

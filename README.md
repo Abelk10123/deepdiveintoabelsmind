@@ -12,6 +12,27 @@ It's one static HTML page with inline CSS. There's no framework and no build ste
 
 The full history, newest first. Every version shipped as its own pull request.
 
+### v1.3.0: Sprint 7, colours and captions (1 Dec 2026)
+
+**Changed**
+- New colours: dark grey text with a dark blue accent. Dark mode is a dark grey background with a lighter blue accent so it stays readable.
+- The theme switch is now a moon or sun icon instead of words. Screen readers still hear "Switch to dark mode" or "Switch to light mode".
+- Every travel photo has a proper caption with the place, written by me, and the alt text now names the place too.
+- The CV links now point at the new file directly, so browsers that saved the old CV fetch the new one.
+
+**Removed**
+- One duplicate sunrise photo from Ningbo. The gallery now has 13.
+
+**Checked**
+- If a photo doesn't load, its description and caption still show in its place.
+- No sideways scroll at 320px, in light or dark.
+
+**Known issues**
+- The last two photos (the street with people in costume, and the palm trees) still have descriptive captions without a place.
+- The About me copy is still a draft.
+
+---
+
 ### v1.2.0: Sprint 6, authentic touch-up (1 Dec 2026)
 
 **Added**
@@ -145,7 +166,8 @@ This is the first full release. Nothing new on the page. This sprint was a final
 | v1.0.0 | 4. Release | Sat 28 Nov | Final checks and full patch notes |
 | v1.1.0 | 5. Content top-up | Mon 30 Nov | More projects, photos with captions, GitHub link slots, newer CV |
 | v1.2.0 | 6. Authentic touch-up | Tue 1 Dec | Dark mode, GitHub link clean-up, final checks |
+| v1.3.0 | 7. Colours and captions | Tue 1 Dec | Grey and blue colours, icon theme switch, travel captions |
 
-After merging, tag `v1.2.0` on `main`.
+After merging, tag `v1.3.0` on `main`.
 
 Every sprint ships as a pull request. Nothing reaches the live site until I've reviewed and merged it.
