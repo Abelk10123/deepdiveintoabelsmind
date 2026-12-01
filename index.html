@@ -20,16 +20,20 @@
 <meta name="twitter:title" content="Abel Kokkattu">
 <meta name="twitter:description" content="Technical enough to build it. Clear enough to explain it.">
 <meta name="twitter:image" content="https://abelk10123.github.io/deepdiveintoabelsmind/images/portrait.jpg">
-<meta name="color-scheme" content="light">
+<meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fff'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='800' font-size='18' text-anchor='middle' fill='%23b93d0b'%3EAK%3C/text%3E%3C/svg%3E">
 <meta name="theme-color" content="#ffffff">
+<script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#141414;--muted:#55524d;--accent:#b93d0b;--line:#141414;--soft:#e6e2dc;--bg:#fff;--wrap:1120px}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--ink:#ece8e2;--muted:#b0aba3;--accent:#f0814d;--line:#ece8e2;--soft:#34312d;--bg:#141312;color-scheme:dark}}
+:root[data-theme=dark]{--ink:#ece8e2;--muted:#b0aba3;--accent:#f0814d;--line:#ece8e2;--soft:#34312d;--bg:#141312;color-scheme:dark}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;color-scheme:light;touch-action:manipulation;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:rgba(185,61,11,.15)}
+html{scroll-behavior:smooth;color-scheme:light dark;touch-action:manipulation;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:rgba(185,61,11,.15)}
+:root[data-theme=light]{color-scheme:light}
 section,[id]{scroll-margin-top:16px}
 p,li{text-wrap:pretty}
 h1,h2,h3{text-wrap:balance}
@@ -41,11 +45,13 @@ a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
 a:hover{color:var(--accent)}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
-.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;background:#fff;padding:10px 14px;z-index:10}
+.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;background:var(--bg);color:var(--ink);padding:10px 14px;z-index:10}
 
 /* photo frame */
 .ph{margin:0;background:var(--soft);overflow:hidden;position:relative}
 .ph img{display:block;width:100%;height:100%;object-fit:cover}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .ph img{filter:brightness(.9)}}
+:root[data-theme=dark] .ph img{filter:brightness(.9)}
 
 /* masthead */
 .top{border-bottom:2px solid var(--line)}
@@ -54,6 +60,8 @@ a:hover{color:var(--accent)}
 .top nav{display:flex;gap:24px;font:600 14px Archivo,sans-serif}
 .top nav a{text-decoration:none;padding:14px 0}
 .top nav a:hover{text-decoration:underline}
+.theme{font:600 14px Archivo,sans-serif;color:inherit;background:none;border:2px solid var(--line);padding:6px 12px;cursor:pointer}
+.theme:hover{border-color:var(--accent);color:var(--accent)}
 
 .hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:end;padding-top:64px;padding-bottom:56px}
 h1{font-weight:800;font-size:clamp(56px,9.5vw,124px);line-height:.9;letter-spacing:-.035em;margin:0}
@@ -94,14 +102,12 @@ ul.plain li{margin:6px 0}
 
 .hobbies{display:flex;flex-wrap:wrap;gap:10px 40px;margin:0;padding:0;list-style:none;font:700 20px Archivo,sans-serif}
 
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0;padding:0;list-style:none}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0;padding:0;list-style:none}
 .gallery li{aspect-ratio:1}
 .gallery .ph{height:100%}
 .gallery img{transition:transform .3s ease}
 .gallery .ph:hover img{transform:scale(1.03)}
 .gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 12px 10px;font:500 13px/1.3 Archivo,sans-serif;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.7))}
-.gh{margin:10px 0 0}
-.gh a{display:inline-block;padding:8px 0;font:700 14px Archivo,sans-serif;color:var(--muted);border-bottom:2px solid var(--line);text-decoration:none}
 
 .cv-actions{margin:16px 0 0;font:700 15px Archivo,sans-serif}
 .cv-actions a{display:inline-block;padding:10px 0;border-bottom:2px solid var(--accent);text-decoration:none}
@@ -110,10 +116,11 @@ details{margin-top:20px}
 summary{display:inline-block;cursor:pointer;font:700 15px/24px Archivo,sans-serif;padding:10px 18px;border:2px solid var(--line);list-style:none}
 summary::-webkit-details-marker{display:none}
 summary::before{content:"+ "}
-details[open] summary::before{content:"2 "}
+details[open] summary::before{content:"− "}
 summary:hover{border-color:var(--accent);color:var(--accent)}
-.cv-frame{display:block;width:100%;height:min(80vh,900px);margin-top:16px;border:1px solid var(--soft)}
+.cv-frame{color-scheme:light;display:block;width:100%;height:min(80vh,900px);margin-top:16px;border:1px solid var(--soft)}
 .note{font:500 14px/1.6 Archivo,sans-serif;color:var(--muted)}
+.cert{display:block;width:100%;max-width:560px;height:auto;margin-top:16px;border:1px solid var(--soft)}
 
 footer{border-top:2px solid var(--line)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;padding-top:28px;padding-bottom:40px;font:500 14px Archivo,sans-serif;color:var(--muted)}
@@ -122,11 +129,12 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
   .hero .wrap{grid-template-columns:1fr;gap:36px;padding-top:40px}
   .hero .ph{max-width:420px}
   section>.wrap{grid-template-columns:1fr;gap:24px;padding-top:40px;padding-bottom:56px}
-  .gallery{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:600px){
   .top .wrap{padding-top:8px;padding-bottom:8px;align-items:flex-start}
   .top nav{flex-wrap:wrap;justify-content:flex-end;gap:0 16px;font-size:13px}
+  .top nav{align-items:center}
   .top nav a{padding:10px 0}
   .cv-frame{height:60vh}
   .job{grid-template-columns:1fr;gap:4px}
@@ -150,6 +158,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
       <a href="#outside">Outside work</a>
       <a href="#travels">Travels</a>
       <a href="#cv">CV</a>
+      <button class="theme" type="button" hidden>Dark mode</button>
     </nav>
   </div>
 </header>
@@ -192,13 +201,18 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
         <div class="when">Jul – Aug 2026</div>
         <div>
           <h3>Software Developer Intern</h3>
-          <p class="meta">Propmarker · <a href="cv/Internship_Certificate.pdf" target="_blank" rel="noopener">View certificate<span class="sr"> (PDF, opens in new tab)</span></a></p>
+          <p class="meta">Propmarker</p>
           <ul class="plain">
             <li>Cleaned and validated property datasets with Python, Pandas and SQL for API and analytics use.</li>
             <li>Supported custom REST API integrations, using Postman to investigate data mismatches and write up reproducible issues.</li>
             <li>Helped source and integrate data for AI-assisted property analysis.</li>
             <li>Tested search, filtering and investment-analysis workflows, and shipped HTML, CSS and JavaScript updates through Git.</li>
           </ul>
+          <details>
+            <summary>View internship certificate</summary>
+            <img class="cert" src="images/internship-certificate.jpg" width="935" height="1210" loading="lazy" alt="Propmarker internship completion letter, 12 October 2026, confirming I completed a summer internship as a Technology Intern from July to August 2026, signed by the Co-founder and CTO.">
+            <p class="note"><a href="cv/Internship_Certificate.pdf" download>Download the certificate (PDF)</a></p>
+          </details>
         </div>
       </article>
       <article class="job">
@@ -258,7 +272,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
           <h3>Android walking tour guide <span class="status">In progress</span></h3>
           <p class="meta">University of Nottingham · COMP3018 · Autumn 2026</p>
           <p>An Android audio-guide app for my Mobile Device Programming module. Users pick and play audio for each tour stop, keep bookmarks and change playback settings. The brief also covers background playback with Android Services and an optional GPS feature that switches the audio as you reach a stop.</p>
-          <p>It’s about app architecture, managing state and keeping the experience reliable as people move between screens and other apps.</p>
+          <p>It’s mostly about app architecture and state, and keeping playback reliable as people move between screens and other apps.</p>
           <p class="tech">Android · Activities · Services · App lifecycle · Location services</p>
           <p class="note">University coursework, code is private and available on request.</p>
         </div>
@@ -269,9 +283,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
           <h3>B2B account prioritisation &amp; CRM tool <span class="status">In progress</span></h3>
           <p class="meta">Personal project · Oct 2026 – now</p>
           <p>A Python prototype that explores how a business can prioritise potential customers with transparent scoring and structured account data. The business case is a fictional B2B property-data supplier. Planned features are customer-fit scoring, opportunity tracking, account planning and CRM integration.</p>
-          <p>I want to understand how sales teams can use data to find suitable opportunities, organise their pipeline and connect customer needs to the value of a technical product.</p>
+          <p>I want to understand how sales teams can use data to find the right opportunities and connect customer needs to what a technical product offers.</p>
           <p class="tech">Python · Streamlit · Data analysis · CRM workflow design</p>
-          <p class="gh"><a href="#" aria-disabled="true" onclick="return false">GitHub link coming soon</a></p>
+          <p class="note">Code is available on request.</p>
         </div>
       </article>
       <article class="proj">
@@ -282,7 +296,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
           <p>A customer-service prototype that explores how AI could help a team categorise and review incoming enquiries. It focuses on classification, validation and staff oversight, and on weighing the cost against the likely benefit of automating enquiry handling.</p>
           <p>The aim is to see how AI can support customer service while keeping its decisions understandable and reviewable by staff.</p>
           <p class="tech">Python · Streamlit · AI integration · Workflow design · Evaluation</p>
-          <p class="gh"><a href="#" aria-disabled="true" onclick="return false">GitHub link coming soon</a></p>
+          <p class="note">Code is available on request.</p>
         </div>
       </article>
       <article class="proj">
@@ -313,7 +327,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
           <p class="meta">Oct 2025 – Jan 2026</p>
           <p>I analysed 1,599 wine-quality observations across 11 features, with data cleaning, exploratory analysis and visualisation. I then compared Linear Regression with a Decision Tree on MAE and R². The linear model scored R² 0.316 and the tree 0.249.</p>
           <p class="tech">Python · Data cleaning · Exploratory analysis · Data visualisation · Linear Regression · Decision Tree</p>
-          <p class="gh"><a href="#" aria-disabled="true" onclick="return false">GitHub link coming soon</a></p>
+          <p class="note">Code is available on request.</p>
         </div>
       </article>
     </div>
@@ -392,5 +406,15 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
     <span><a href="https://www.linkedin.com/in/abel-k-1192822a4/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/Abelk10123" target="_blank" rel="noopener">GitHub</a> · <a href="mailto:abelkokkattu@gmail.com">Email</a></span>
   </div>
 </footer>
+<script>
+(function(){
+  var r=document.documentElement,b=document.querySelector(".theme"),m=matchMedia("(prefers-color-scheme:dark)"),t=document.querySelector('meta[name=theme-color]');
+  function dark(){var v=r.getAttribute("data-theme");return v?v==="dark":m.matches}
+  function sync(){b.textContent=dark()?"Light mode":"Dark mode";t.content=dark()?"#141312":"#ffffff"}
+  b.hidden=false;sync();
+  b.addEventListener("click",function(){var v=dark()?"light":"dark";r.setAttribute("data-theme",v);try{localStorage.setItem("theme",v)}catch(e){}sync()});
+  m.addEventListener("change",sync);
+})();
+</script>
 </body>
 </html>
