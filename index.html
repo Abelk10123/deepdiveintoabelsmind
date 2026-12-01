@@ -102,7 +102,7 @@ ul.plain li{margin:6px 0}
 
 .hobbies{display:flex;flex-wrap:wrap;gap:10px 40px;margin:0;padding:0;list-style:none;font:700 20px Archivo,sans-serif}
 
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0;padding:0;list-style:none}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0;padding:0;list-style:none}
 .gallery li{aspect-ratio:1}
 .gallery .ph{height:100%}
 .gallery img{transition:transform .3s ease}
@@ -120,6 +120,7 @@ details[open] summary::before{content:"− "}
 summary:hover{border-color:var(--accent);color:var(--accent)}
 .cv-frame{color-scheme:light;display:block;width:100%;height:min(80vh,900px);margin-top:16px;border:1px solid var(--soft)}
 .note{font:500 14px/1.6 Archivo,sans-serif;color:var(--muted)}
+.cert{display:block;width:100%;max-width:560px;height:auto;margin-top:16px;border:1px solid var(--soft)}
 
 footer{border-top:2px solid var(--line)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;padding-top:28px;padding-bottom:40px;font:500 14px Archivo,sans-serif;color:var(--muted)}
@@ -128,7 +129,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
   .hero .wrap{grid-template-columns:1fr;gap:36px;padding-top:40px}
   .hero .ph{max-width:420px}
   section>.wrap{grid-template-columns:1fr;gap:24px;padding-top:40px;padding-bottom:56px}
-  .gallery{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:600px){
   .top .wrap{padding-top:8px;padding-bottom:8px;align-items:flex-start}
@@ -200,13 +201,18 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
         <div class="when">Jul – Aug 2026</div>
         <div>
           <h3>Software Developer Intern</h3>
-          <p class="meta">Propmarker · <a href="cv/Internship_Certificate.pdf" target="_blank" rel="noopener">View certificate<span class="sr"> (PDF, opens in new tab)</span></a></p>
+          <p class="meta">Propmarker</p>
           <ul class="plain">
             <li>Cleaned and validated property datasets with Python, Pandas and SQL for API and analytics use.</li>
             <li>Supported custom REST API integrations, using Postman to investigate data mismatches and write up reproducible issues.</li>
             <li>Helped source and integrate data for AI-assisted property analysis.</li>
             <li>Tested search, filtering and investment-analysis workflows, and shipped HTML, CSS and JavaScript updates through Git.</li>
           </ul>
+          <details>
+            <summary>View internship certificate</summary>
+            <img class="cert" src="images/internship-certificate.jpg" width="935" height="1210" loading="lazy" alt="Propmarker internship completion letter, 12 October 2026, confirming I completed a summer internship as a Technology Intern from July to August 2026, signed by the Co-founder and CTO.">
+            <p class="note"><a href="cv/Internship_Certificate.pdf" download>Download the certificate (PDF)</a></p>
+          </details>
         </div>
       </article>
       <article class="job">

@@ -22,12 +22,14 @@ The full history, newest first. Every version shipped as its own pull request.
 - Two sentences in the project copy are shorter and plainer.
 - The open state of "Preview my CV" now shows a minus sign. It had a stray hidden character before.
 - The skip link follows the theme colours.
+- The internship certificate now opens as a preview on the page, with a download link underneath, so it no longer opens the PDF in a new tab.
+- Gallery columns now always shrink to fit the screen, even when photos haven't loaded yet.
 
 **Checked**
 - LinkedIn, GitHub, the mailto link, the CV PDF and the internship certificate are all in place. LinkedIn redirects automated requests, so I couldn't confirm it past that.
 - My phone number isn't in the repo or in the CV PDF text.
 - No tracked file mentions the tools I used, and there are no hidden characters in the HTML or Markdown.
-- No sideways scroll at 1440, 390 and 320px, in light or dark.
+- No sideways scroll at 320, 390 (phones), 768, 820, 1024 (iPad sizes) and 1440px, in light or dark.
 
 **Known issues**
 - The About me copy is still a draft. Its facts are unchanged. I should rewrite it in my own words.
