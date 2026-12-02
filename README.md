@@ -22,11 +22,13 @@ The full history, newest first. Every version shipped as its own pull request.
 
 **Added**
 - Basketball in Outside work.
+- Our team poster under the EV decision support platform, with a caption and a full text description for screen readers.
 - The Cyborg Platformer back in Projects: my COMP2013 coursework, moving a Java Swing game to JavaFX MVC. The code is private and available on request.
 - A pop-up before you leave the site, open your email app or download a file, with "Stay here" and "Continue".
 
 **Changed**
 - LinkedIn and GitHub show as logos instead of words, at the top and in the footer.
+- The theme icon no longer has a box around it.
 
 **Removed**
 - One duplicate sunrise photo from Ningbo. The gallery now has 13.

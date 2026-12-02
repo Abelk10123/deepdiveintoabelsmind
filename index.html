@@ -60,8 +60,8 @@ a:hover{color:var(--accent)}
 .top nav{display:flex;gap:24px;font:600 14px Archivo,sans-serif}
 .top nav a{text-decoration:none;padding:14px 0}
 .top nav a:hover{text-decoration:underline}
-.theme{display:inline-grid;place-items:center;width:40px;height:40px;color:inherit;background:none;border:2px solid var(--line);padding:0;cursor:pointer}
-.theme:hover{border-color:var(--accent);color:var(--accent)}
+.theme{display:inline-grid;place-items:center;width:40px;height:40px;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+.theme:hover{color:var(--accent)}
 
 .hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:end;padding-top:64px;padding-bottom:56px}
 h1{font-weight:800;font-size:clamp(56px,9.5vw,124px);line-height:.9;letter-spacing:-.035em;margin:0}
@@ -130,6 +130,9 @@ dialog p{margin:0 0 20px;line-height:1.5}
 .leave-btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-end}
 .leave-btns button{font:700 15px Archivo,sans-serif;padding:10px 18px;border:2px solid var(--line);background:none;color:inherit;cursor:pointer}
 .leave-btns .go{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.poster{margin:16px 0 0;max-width:340px}
+.poster-img{display:block;width:100%;height:auto;border:1px solid var(--soft)}
+.poster figcaption{font:500 14px/1.5 Archivo,sans-serif;color:var(--muted);margin-top:8px}
 .cert{display:block;width:100%;max-width:560px;height:auto;margin-top:16px;border:1px solid var(--soft)}
 
 footer{border-top:2px solid var(--line)}
@@ -318,6 +321,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
           <p>It runs on a 614-record vehicle dataset, and the maps are built with Folium. The data work used Pandas, Plotly and SQLite, and the project has 153 automated pytest tests across 17 modules.</p>
           <p class="tech">Python · Streamlit · Pandas · Plotly · Folium · SQLite · pytest</p>
           <p class="note">Private team repository, code is available on request.</p>
+          <figure class="poster">
+            <img class="poster-img" src="images/ev-poster.jpg" width="862" height="1248" loading="lazy" alt="Team 11's University of Nottingham poster titled 'Is an EV right for you?', describing a data-driven interactive website that helps UK drivers make informed EV decisions. It asks questions about fuel costs, lifestyle fit, CO2 savings and EV myths, then lists the tool's features: EV vs fuel costs, personalised insights, charging point finder, vehicle comparison tool, trusted UK data and EV myths debunked. It shows UN Sustainable Development Goals 7, 11, 12 and 13 and a QR code to try the tool.">
+            <figcaption>Our team's poster for the project: "Is an EV right for you?"</figcaption>
+          </figure>
         </div>
       </article>
       <article class="proj">
