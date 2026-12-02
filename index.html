@@ -70,6 +70,9 @@ h1{font-weight:800;font-size:clamp(56px,9.5vw,124px);line-height:.9;letter-spaci
 .links{overflow-wrap:anywhere}
 .links a{display:inline-block;padding:10px 0;line-height:24px;border-bottom:2px solid var(--accent);text-decoration:none}
 .links a:hover{color:var(--accent)}
+.links{align-items:center}
+.links a.icon,footer a.icon{display:inline-grid;place-items:center;border:0;padding:8px;margin:-8px 0;vertical-align:middle;line-height:0}
+footer a.icon{padding:12px;margin:-12px -4px}
 .hero .ph{aspect-ratio:4/5}
 
 /* sections */
@@ -120,6 +123,13 @@ details[open] summary::before{content:"− "}
 summary:hover{border-color:var(--accent);color:var(--accent)}
 .cv-frame{color-scheme:light;display:block;width:100%;height:min(80vh,900px);margin-top:16px;border:1px solid var(--soft)}
 .note{font:500 14px/1.6 Archivo,sans-serif;color:var(--muted)}
+dialog{max-width:min(440px,calc(100vw - 32px));padding:28px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.55)}
+dialog h2{margin:0 0 12px}
+dialog p{margin:0 0 20px;line-height:1.5}
+.leave-btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-end}
+.leave-btns button{font:700 15px Archivo,sans-serif;padding:10px 18px;border:2px solid var(--line);background:none;color:inherit;cursor:pointer}
+.leave-btns .go{background:var(--accent);border-color:var(--accent);color:var(--bg)}
 .cert{display:block;width:100%;max-width:560px;height:auto;margin-top:16px;border:1px solid var(--soft)}
 
 footer{border-top:2px solid var(--line)}
@@ -170,8 +180,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
       <h1>Abel<br>Kokkattu</h1>
       <p class="pitch">Computer Science student at the University of Nottingham. Technical enough to build it, clear enough to explain it. I’m looking for tech sales and consulting roles in London.</p>
       <ul class="links">
-        <li><a href="https://www.linkedin.com/in/abel-k-1192822a4/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span><span class="sr"> (opens in new tab)</span></a></li>
-        <li><a href="https://github.com/Abelk10123" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span><span class="sr"> (opens in new tab)</span></a></li>
+        <li><a class="icon" href="https://www.linkedin.com/in/abel-k-1192822a4/" target="_blank" rel="noopener" aria-label="LinkedIn (opens in new tab)" title="LinkedIn"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a></li>
+        <li><a class="icon" href="https://github.com/Abelk10123" target="_blank" rel="noopener" aria-label="GitHub (opens in new tab)" title="GitHub"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57l-.02-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .32.21.7.82.58A12 12 0 0 0 12 .3"/></svg></a></li>
         <li><a href="mailto:abelkokkattu@gmail.com">abelkokkattu@gmail.com</a></li>
       </ul>
     </div>
@@ -330,6 +340,17 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
           <p class="note">Code is available on request.</p>
         </div>
       </article>
+      <article class="proj">
+        <div class="n" aria-hidden="true">08</div>
+        <div>
+          <h3>Cyborg Platformer: legacy refactor</h3>
+          <p class="meta">University of Nottingham · COMP2013 Developing Maintainable Software</p>
+          <p>A zombie platform shooter: you get three hearts, shoot zombies for 100 points each and try to finish the level. I moved the legacy Java Swing game to a JavaFX MVC architecture across several releases, using a Swing–JavaFX bridge so the old behaviour kept working, with JUnit tests running under headless CI.</p>
+          <p>Along the way I added a start menu, a pause mode, a score system and a HUD for health, score, attempts and time. Levels load from a text file, and the gravity and collision code is written by hand.</p>
+          <p class="tech">Java 17 · JavaFX · Swing · JUnit 5 · Maven · MVC</p>
+          <p class="note">University coursework, code is private and available on request.</p>
+        </div>
+      </article>
     </div>
   </div>
 </section>
@@ -356,6 +377,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
       <li>Table Tennis</li>
       <li>Travelling</li>
       <li>Meditation</li>
+      <li>Basketball</li>
     </ul>
   </div>
 </section>
@@ -399,10 +421,17 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
 </section>
 </main>
 
+<dialog id="leave" aria-labelledby="leave-h">
+  <form method="dialog">
+    <h2 id="leave-h">Before you go</h2>
+    <p id="leave-msg"></p>
+    <div class="leave-btns"><button value="cancel" autofocus>Stay here</button><button value="ok" class="go">Continue</button></div>
+  </form>
+</dialog>
 <footer>
   <div class="wrap">
     <span>Abel Kokkattu</span>
-    <span><a href="https://www.linkedin.com/in/abel-k-1192822a4/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/Abelk10123" target="_blank" rel="noopener">GitHub</a> · <a href="mailto:abelkokkattu@gmail.com">Email</a></span>
+    <span><a class="icon" href="https://www.linkedin.com/in/abel-k-1192822a4/" target="_blank" rel="noopener" aria-label="LinkedIn (opens in new tab)" title="LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a> <a class="icon" href="https://github.com/Abelk10123" target="_blank" rel="noopener" aria-label="GitHub (opens in new tab)" title="GitHub"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57l-.02-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .32.21.7.82.58A12 12 0 0 0 12 .3"/></svg></a> · <a href="mailto:abelkokkattu@gmail.com">Email</a></span>
   </div>
 </footer>
 <script>
@@ -413,6 +442,21 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
   b.hidden=false;sync();
   b.addEventListener("click",function(){var v=dark()?"light":"dark";r.setAttribute("data-theme",v);try{localStorage.setItem("theme",v)}catch(e){}sync()});
   m.addEventListener("change",sync);
+  // Warn before leaving the site, opening the mail app or downloading a file.
+  var d=document.getElementById("leave"),msg=document.getElementById("leave-msg"),pend=null;
+  if(!d||!d.showModal)return;
+  document.addEventListener("click",function(e){
+    var a=e.target.closest&&e.target.closest('a[target="_blank"],a[download],a[href^="mailto:"]');
+    if(!a)return;
+    if(a.dataset.ok){delete a.dataset.ok;return}
+    e.preventDefault();pend=a;
+    var h=a.getAttribute("href");
+    msg.textContent=a.hasAttribute("download")?"This will download "+h.split("/").pop().split("?")[0]+" to your device.":
+      h.indexOf("mailto:")===0?"This will open your email app to write to "+h.slice(7)+".":
+      "You're leaving this site. "+a.hostname.replace(/^www\./,"")+" will open in a new tab.";
+    d.returnValue="";d.showModal();
+  });
+  d.addEventListener("close",function(){if(d.returnValue==="ok"&&pend){pend.dataset.ok="1";pend.click()}pend=null});
 })();
 </script>
 </body>

@@ -20,6 +20,14 @@ The full history, newest first. Every version shipped as its own pull request.
 - Every travel photo has a proper caption with the place, written by me, and the alt text now names the place too.
 - The CV links now point at the new file directly, so browsers that saved the old CV fetch the new one.
 
+**Added**
+- Basketball in Outside work.
+- The Cyborg Platformer back in Projects: my COMP2013 coursework, moving a Java Swing game to JavaFX MVC. The code is private and available on request.
+- A pop-up before you leave the site, open your email app or download a file, with "Stay here" and "Continue".
+
+**Changed**
+- LinkedIn and GitHub show as logos instead of words, at the top and in the footer.
+
 **Removed**
 - One duplicate sunrise photo from Ningbo. The gallery now has 13.
 
