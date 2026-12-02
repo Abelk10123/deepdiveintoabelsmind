@@ -21,18 +21,18 @@
 <meta name="twitter:description" content="Technical enough to build it. Clear enough to explain it.">
 <meta name="twitter:image" content="https://abelk10123.github.io/deepdiveintoabelsmind/images/portrait.jpg">
 <meta name="color-scheme" content="light dark">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fff'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='800' font-size='18' text-anchor='middle' fill='%23b93d0b'%3EAK%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fff'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='800' font-size='18' text-anchor='middle' fill='%231d4e89'%3EAK%3C/text%3E%3C/svg%3E">
 <meta name="theme-color" content="#ffffff">
 <script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#141414;--muted:#55524d;--accent:#b93d0b;--line:#141414;--soft:#e6e2dc;--bg:#fff;--wrap:1120px}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--ink:#ece8e2;--muted:#b0aba3;--accent:#f0814d;--line:#ece8e2;--soft:#34312d;--bg:#141312;color-scheme:dark}}
-:root[data-theme=dark]{--ink:#ece8e2;--muted:#b0aba3;--accent:#f0814d;--line:#ece8e2;--soft:#34312d;--bg:#141312;color-scheme:dark}
+:root{--ink:#1f2328;--muted:#545b64;--accent:#1d4e89;--line:#1f2328;--soft:#e3e6ea;--bg:#fff;--wrap:1120px}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--ink:#e6e8eb;--muted:#a8afb8;--accent:#8db4e8;--line:#e6e8eb;--soft:#33383f;--bg:#1c1f24;color-scheme:dark}}
+:root[data-theme=dark]{--ink:#e6e8eb;--muted:#a8afb8;--accent:#8db4e8;--line:#e6e8eb;--soft:#33383f;--bg:#1c1f24;color-scheme:dark}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;color-scheme:light dark;touch-action:manipulation;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:rgba(185,61,11,.15)}
+html{scroll-behavior:smooth;color-scheme:light dark;touch-action:manipulation;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:rgba(29,78,137,.15)}
 :root[data-theme=light]{color-scheme:light}
 section,[id]{scroll-margin-top:16px}
 p,li{text-wrap:pretty}
@@ -49,7 +49,7 @@ a:hover{color:var(--accent)}
 
 /* photo frame */
 .ph{margin:0;background:var(--soft);overflow:hidden;position:relative}
-.ph img{display:block;width:100%;height:100%;object-fit:cover}
+.ph img{display:block;width:100%;height:100%;object-fit:cover;color:var(--ink);font:500 14px/1.4 Archivo,sans-serif}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .ph img{filter:brightness(.9)}}
 :root[data-theme=dark] .ph img{filter:brightness(.9)}
 
@@ -60,8 +60,8 @@ a:hover{color:var(--accent)}
 .top nav{display:flex;gap:24px;font:600 14px Archivo,sans-serif}
 .top nav a{text-decoration:none;padding:14px 0}
 .top nav a:hover{text-decoration:underline}
-.theme{font:600 14px Archivo,sans-serif;color:inherit;background:none;border:2px solid var(--line);padding:6px 12px;cursor:pointer}
-.theme:hover{border-color:var(--accent);color:var(--accent)}
+.theme{display:inline-grid;place-items:center;width:40px;height:40px;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+.theme:hover{color:var(--accent)}
 
 .hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:end;padding-top:64px;padding-bottom:56px}
 h1{font-weight:800;font-size:clamp(56px,9.5vw,124px);line-height:.9;letter-spacing:-.035em;margin:0}
@@ -70,6 +70,9 @@ h1{font-weight:800;font-size:clamp(56px,9.5vw,124px);line-height:.9;letter-spaci
 .links{overflow-wrap:anywhere}
 .links a{display:inline-block;padding:10px 0;line-height:24px;border-bottom:2px solid var(--accent);text-decoration:none}
 .links a:hover{color:var(--accent)}
+.links{align-items:center}
+.links a.icon,footer a.icon{display:inline-grid;place-items:center;border:0;padding:8px;margin:-8px 0;vertical-align:middle;line-height:0}
+footer a.icon{padding:12px;margin:-12px -4px}
 .hero .ph{aspect-ratio:4/5}
 
 /* sections */
@@ -120,6 +123,16 @@ details[open] summary::before{content:"− "}
 summary:hover{border-color:var(--accent);color:var(--accent)}
 .cv-frame{color-scheme:light;display:block;width:100%;height:min(80vh,900px);margin-top:16px;border:1px solid var(--soft)}
 .note{font:500 14px/1.6 Archivo,sans-serif;color:var(--muted)}
+dialog{max-width:min(440px,calc(100vw - 32px));padding:28px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.55)}
+dialog h2{margin:0 0 12px}
+dialog p{margin:0 0 20px;line-height:1.5}
+.leave-btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-end}
+.leave-btns button{font:700 15px Archivo,sans-serif;padding:10px 18px;border:2px solid var(--line);background:none;color:inherit;cursor:pointer}
+.leave-btns .go{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.poster{margin:16px 0 0;max-width:340px}
+.poster-img{display:block;width:100%;height:auto;border:1px solid var(--soft)}
+.poster figcaption{font:500 14px/1.5 Archivo,sans-serif;color:var(--muted);margin-top:8px}
 .cert{display:block;width:100%;max-width:560px;height:auto;margin-top:16px;border:1px solid var(--soft)}
 
 footer{border-top:2px solid var(--line)}
@@ -158,7 +171,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
       <a href="#outside">Outside work</a>
       <a href="#travels">Travels</a>
       <a href="#cv">CV</a>
-      <button class="theme" type="button" hidden>Dark mode</button>
+      <button class="theme" type="button" aria-label="Switch to dark mode" hidden><svg class="moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="currentColor"/></svg><svg class="sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
     </nav>
   </div>
 </header>
@@ -170,8 +183,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
       <h1>Abel<br>Kokkattu</h1>
       <p class="pitch">Computer Science student at the University of Nottingham. Technical enough to build it, clear enough to explain it. I’m looking for tech sales and consulting roles in London.</p>
       <ul class="links">
-        <li><a href="https://www.linkedin.com/in/abel-k-1192822a4/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span><span class="sr"> (opens in new tab)</span></a></li>
-        <li><a href="https://github.com/Abelk10123" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span><span class="sr"> (opens in new tab)</span></a></li>
+        <li><a class="icon" href="https://www.linkedin.com/in/abel-k-1192822a4/" target="_blank" rel="noopener" aria-label="LinkedIn (opens in new tab)" title="LinkedIn"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a></li>
+        <li><a class="icon" href="https://github.com/Abelk10123" target="_blank" rel="noopener" aria-label="GitHub (opens in new tab)" title="GitHub"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57l-.02-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .32.21.7.82.58A12 12 0 0 0 12 .3"/></svg></a></li>
         <li><a href="mailto:abelkokkattu@gmail.com">abelkokkattu@gmail.com</a></li>
       </ul>
     </div>
@@ -308,6 +321,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
           <p>It runs on a 614-record vehicle dataset, and the maps are built with Folium. The data work used Pandas, Plotly and SQLite, and the project has 153 automated pytest tests across 17 modules.</p>
           <p class="tech">Python · Streamlit · Pandas · Plotly · Folium · SQLite · pytest</p>
           <p class="note">Private team repository, code is available on request.</p>
+          <figure class="poster">
+            <img class="poster-img" src="images/ev-poster.jpg" width="862" height="1248" loading="lazy" alt="Team 11's University of Nottingham poster titled 'Is an EV right for you?', describing a data-driven interactive website that helps UK drivers make informed EV decisions. It asks questions about fuel costs, lifestyle fit, CO2 savings and EV myths, then lists the tool's features: EV vs fuel costs, personalised insights, charging point finder, vehicle comparison tool, trusted UK data and EV myths debunked. It shows UN Sustainable Development Goals 7, 11, 12 and 13 and a QR code to try the tool.">
+            <figcaption>Our team's poster for the project: "Is an EV right for you?"</figcaption>
+          </figure>
         </div>
       </article>
       <article class="proj">
@@ -328,6 +345,17 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
           <p>I analysed 1,599 wine-quality observations across 11 features, with data cleaning, exploratory analysis and visualisation. I then compared Linear Regression with a Decision Tree on MAE and R². The linear model scored R² 0.316 and the tree 0.249.</p>
           <p class="tech">Python · Data cleaning · Exploratory analysis · Data visualisation · Linear Regression · Decision Tree</p>
           <p class="note">Code is available on request.</p>
+        </div>
+      </article>
+      <article class="proj">
+        <div class="n" aria-hidden="true">08</div>
+        <div>
+          <h3>Cyborg Platformer: legacy refactor</h3>
+          <p class="meta">University of Nottingham · COMP2013 Developing Maintainable Software</p>
+          <p>A zombie platform shooter: you get three hearts, shoot zombies for 100 points each and try to finish the level. I moved the legacy Java Swing game to a JavaFX MVC architecture across several releases, using a Swing–JavaFX bridge so the old behaviour kept working, with JUnit tests running under headless CI.</p>
+          <p>Along the way I added a start menu, a pause mode, a score system and a HUD for health, score, attempts and time. Levels load from a text file, and the gravity and collision code is written by hand.</p>
+          <p class="tech">Java 17 · JavaFX · Swing · JUnit 5 · Maven · MVC</p>
+          <p class="note">University coursework, code is private and available on request.</p>
         </div>
       </article>
     </div>
@@ -356,6 +384,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
       <li>Table Tennis</li>
       <li>Travelling</li>
       <li>Meditation</li>
+      <li>Basketball</li>
     </ul>
   </div>
 </section>
@@ -365,20 +394,19 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
     <h2 id="trav-h">Travels</h2>
     <div>
     <ul class="gallery">
-      <li><figure class="ph"><img src="images/travel-01.jpg" alt="A city skyline with tall towers across a stretch of water at dusk" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>City skyline across the water at dusk</figcaption></figure></li>
-      <li><figure class="ph"><img src="images/travel-02.jpg" alt="A cable car line above snow-covered mountains and a glacier" width="1600" height="901" loading="lazy" decoding="async"><figcaption>Cable car line over a glacier</figcaption></figure></li>
-      <li><figure class="ph"><img src="images/travel-03.jpg" alt="Snowy mountain peaks seen past a cable car mast, with a red train below" width="1600" height="901" loading="lazy" decoding="async"><figcaption>Snowy peaks above a red train</figcaption></figure></li>
-      <li><figure class="ph"><img src="images/travel-04.jpg" alt="A busy street at night lit by bright neon signs" width="1020" height="1600" loading="lazy" decoding="async"><figcaption>Neon signs on a busy night street</figcaption></figure></li>
-      <li><figure class="ph"><img src="images/travel-05.jpg" alt="A wide empty road at sunrise lined with city buildings" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>Empty road at sunrise</figcaption></figure></li>
-      <li><figure class="ph"><img src="images/travel-06.jpg" alt="A road with a cycle lane, the sun low behind the buildings" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>Low sun along a cycle lane</figcaption></figure></li>
-      <li><figure class="ph"><img src="images/travel-07.jpg" alt="A table with a charcoal grill and plates of sliced meat" width="1600" height="901" loading="lazy" decoding="async"><figcaption>Charcoal grill and sliced meat</figcaption></figure></li>
-      <li><figure class="ph"><img src="images/travel-08.jpg" alt="A hot pot on a wooden table surrounded by side dishes" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>Hot pot and side dishes</figcaption></figure></li>
-      <li><figure class="ph"><img src="images/travel-09.jpg" alt="A rice bowl and small side dishes on a red counter" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>Rice bowl on a red counter</figcaption></figure></li>
-      <li><figure class="ph"><img src="images/travel-10.jpg" alt="A bamboo tray with bowls of rice and stewed dishes" width="739" height="1600" loading="lazy" decoding="async"><figcaption>Rice and stewed dishes on a bamboo tray</figcaption></figure></li>
-      <li><figure class="ph"><img src="images/travel-11.jpg" alt="A tray of chips and a toasted sandwich wrapped in foil" width="1600" height="1600" loading="lazy" decoding="async"><figcaption>Chips and a toasted sandwich</figcaption></figure></li>
-      <li><figure class="ph"><img src="images/travel-12.jpg" alt="Two pastries and an iced green drink on a table" width="1600" height="1600" loading="lazy" decoding="async"><figcaption>Pastries and an iced green drink</figcaption></figure></li>
-      <li><figure class="ph"><img src="images/travel-13.jpg" alt="Three people posing in a busy pedestrian street at sunset, two in long traditional-style costumes, with ornate multi-storey buildings behind" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>Street at sunset with people in costume</figcaption></figure></li>
-      <li><figure class="ph"><img src="images/travel-14.jpg" alt="Palm trees and bushes under a blue sky beside a road with parked cars" width="1600" height="720" loading="lazy" decoding="async"><figcaption>Palm trees and blue sky by a road</figcaption></figure></li>
+      <li><figure class="ph"><img src="images/travel-01.jpg" alt="The Shanghai skyline across the water at dusk" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>Shanghai skyline</figcaption></figure></li>
+      <li><figure class="ph"><img src="images/travel-02.jpg" alt="A cable car line above snow-covered mountains and a glacier in Switzerland" width="1600" height="901" loading="lazy" decoding="async"><figcaption>Views from the cable car in Switzerland</figcaption></figure></li>
+      <li><figure class="ph"><img src="images/travel-03.jpg" alt="Snowy Alpine peaks seen past a cable car mast, with a red train below" width="1600" height="901" loading="lazy" decoding="async"><figcaption>Train through the Alps</figcaption></figure></li>
+      <li><figure class="ph"><img src="images/travel-04.jpg" alt="A busy street in Vietnam at night, lit by bright neon signs" width="1020" height="1600" loading="lazy" decoding="async"><figcaption>Vietnam Night Life</figcaption></figure></li>
+      <li><figure class="ph"><img src="images/travel-05.jpg" alt="A wide empty road at sunrise in Ningbo, China, lined with city buildings" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>Sunrise in Ningbo, China</figcaption></figure></li>
+      <li><figure class="ph"><img src="images/travel-07.jpg" alt="A charcoal grill and plates of sliced meat on a restaurant table in China" width="1600" height="901" loading="lazy" decoding="async"><figcaption>Grilled meat that I really enjoyed in a restaurant in China</figcaption></figure></li>
+      <li><figure class="ph"><img src="images/travel-08.jpg" alt="A Korean hot pot on a wooden table surrounded by side dishes" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>Korean food with hotpot</figcaption></figure></li>
+      <li><figure class="ph"><img src="images/travel-09.jpg" alt="A Japanese rice bowl, skewers and seaweed on a red counter" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>Japanese skewers, seaweed, very YUM!</figcaption></figure></li>
+      <li><figure class="ph"><img src="images/travel-10.jpg" alt="A traditional Vietnamese breakfast of rice and stewed dishes on a bamboo tray" width="739" height="1600" loading="lazy" decoding="async"><figcaption>Traditional Vietnamese breakfast</figcaption></figure></li>
+      <li><figure class="ph"><img src="images/travel-11.jpg" alt="A tray of chips and a toasted sandwich wrapped in foil from my favourite food spot in Nottingham" width="1600" height="1600" loading="lazy" decoding="async"><figcaption>My favourite food spot in Nottingham</figcaption></figure></li>
+      <li><figure class="ph"><img src="images/travel-12.jpg" alt="Two pastries and an iced green drink on a café table" width="1600" height="1600" loading="lazy" decoding="async"><figcaption>I love pastries and visiting cafes!</figcaption></figure></li>
+      <li><figure class="ph"><img src="images/travel-13.jpg" alt="Three people on a busy street in Shanghai at sunset, two of them in traditional Chinese clothing, with ornate buildings behind" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>Picture I took when I met two people wearing traditional Chinese clothing in Shanghai</figcaption></figure></li>
+      <li><figure class="ph"><img src="images/travel-14.jpg" alt="Palm trees under a blue sky beside a road in Kerala, India" width="1600" height="720" loading="lazy" decoding="async"><figcaption>Driving through Kerala</figcaption></figure></li>
     </ul>
     </div>
   </div>
@@ -388,11 +416,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
   <div class="wrap">
     <h2 id="cv-h">CV</h2>
     <div>
-      <p class="cv-actions"><a href="cv/Abel_Kokkattu_CV.pdf" download>Download my CV (PDF)</a></p>
+      <p class="cv-actions"><a href="cv/Abel_Kokkattu_CV.pdf?v=1.3" download>Download my CV (PDF)</a></p>
       <details>
         <summary>Preview my CV</summary>
-        <object class="cv-frame" data="cv/Abel_Kokkattu_CV.pdf" type="application/pdf" aria-label="My CV as a PDF">
-          <p>Your browser can’t show the PDF here. <a href="cv/Abel_Kokkattu_CV.pdf" download>Download my CV (PDF)</a>.</p>
+        <object class="cv-frame" data="cv/Abel_Kokkattu_CV.pdf?v=1.3" type="application/pdf" aria-label="My CV as a PDF">
+          <p>Your browser can’t show the PDF here. <a href="cv/Abel_Kokkattu_CV.pdf?v=1.3" download>Download my CV (PDF)</a>.</p>
         </object>
       </details>
     </div>
@@ -400,20 +428,42 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
 </section>
 </main>
 
+<dialog id="leave" aria-labelledby="leave-h">
+  <form method="dialog">
+    <h2 id="leave-h">Before you go</h2>
+    <p id="leave-msg"></p>
+    <div class="leave-btns"><button value="cancel" autofocus>Stay here</button><button value="ok" class="go">Continue</button></div>
+  </form>
+</dialog>
 <footer>
   <div class="wrap">
     <span>Abel Kokkattu</span>
-    <span><a href="https://www.linkedin.com/in/abel-k-1192822a4/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/Abelk10123" target="_blank" rel="noopener">GitHub</a> · <a href="mailto:abelkokkattu@gmail.com">Email</a></span>
+    <span><a class="icon" href="https://www.linkedin.com/in/abel-k-1192822a4/" target="_blank" rel="noopener" aria-label="LinkedIn (opens in new tab)" title="LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a> <a class="icon" href="https://github.com/Abelk10123" target="_blank" rel="noopener" aria-label="GitHub (opens in new tab)" title="GitHub"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57l-.02-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .32.21.7.82.58A12 12 0 0 0 12 .3"/></svg></a> · <a href="mailto:abelkokkattu@gmail.com">Email</a></span>
   </div>
 </footer>
 <script>
 (function(){
   var r=document.documentElement,b=document.querySelector(".theme"),m=matchMedia("(prefers-color-scheme:dark)"),t=document.querySelector('meta[name=theme-color]');
   function dark(){var v=r.getAttribute("data-theme");return v?v==="dark":m.matches}
-  function sync(){b.textContent=dark()?"Light mode":"Dark mode";t.content=dark()?"#141312":"#ffffff"}
+  function sync(){var d=dark();b.setAttribute("aria-label",d?"Switch to light mode":"Switch to dark mode");b.title=b.getAttribute("aria-label");b.querySelector(".sun").style.display=d?"":"none";b.querySelector(".moon").style.display=d?"none":"";t.content=dark()?"#1c1f24":"#ffffff"}
   b.hidden=false;sync();
   b.addEventListener("click",function(){var v=dark()?"light":"dark";r.setAttribute("data-theme",v);try{localStorage.setItem("theme",v)}catch(e){}sync()});
   m.addEventListener("change",sync);
+  // Warn before leaving the site, opening the mail app or downloading a file.
+  var d=document.getElementById("leave"),msg=document.getElementById("leave-msg"),pend=null;
+  if(!d||!d.showModal)return;
+  document.addEventListener("click",function(e){
+    var a=e.target.closest&&e.target.closest('a[target="_blank"],a[download],a[href^="mailto:"]');
+    if(!a)return;
+    if(a.dataset.ok){delete a.dataset.ok;return}
+    e.preventDefault();pend=a;
+    var h=a.getAttribute("href");
+    msg.textContent=a.hasAttribute("download")?"This will download "+h.split("/").pop().split("?")[0]+" to your device.":
+      h.indexOf("mailto:")===0?"This will open your email app to write to "+h.slice(7)+".":
+      "You're leaving this site. "+a.hostname.replace(/^www\./,"")+" will open in a new tab.";
+    d.returnValue="";d.showModal();
+  });
+  d.addEventListener("close",function(){if(d.returnValue==="ok"&&pend){pend.dataset.ok="1";pend.click()}pend=null});
 })();
 </script>
 </body>
