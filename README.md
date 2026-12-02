@@ -28,7 +28,6 @@ The full history, newest first. Every version shipped as its own pull request.
 - No sideways scroll at 320px, in light or dark.
 
 **Known issues**
-- The last two photos (the street with people in costume, and the palm trees) still have descriptive captions without a place.
 - The About me copy is still a draft.
 
 ---
